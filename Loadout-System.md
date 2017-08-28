@@ -9,6 +9,8 @@ Das heisst es basiert auf denn Einheiten Classname.
 Die verschieden Fraktionen können einfach in der Lobby bei denn Parameter geändert werden. 
 Oder in der Description.ext
 
+[https://youtu.be/EID58fNHAt8](Video Turtorial Part 1)
+
 ### Fraktionen
 - Vanilla Nato
 - US Army OCP
