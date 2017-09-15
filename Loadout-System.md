@@ -10,7 +10,10 @@ Die verschieden Fraktionen können einfach in der Lobby bei denn Parameter geän
 Oder in der Description.ext
 
 TFW Template Loadout System Turtorial Part 1
-https://youtu.be/EID58fNHAt8
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=EID58fNHAt8
+" target="_blank"><img src="http://img.youtube.com/vi/EID58fNHAt8/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ### Fraktionen
