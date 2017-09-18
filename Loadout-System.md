@@ -86,4 +86,5 @@ Sniper|  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heav
 Spotter |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Jtac  |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Breacher  |  |  |  |  |  |  | :heavy_check_mark:
+Paramedic  |  |  |  |  |  |  | :heavy_check_mark:
 
