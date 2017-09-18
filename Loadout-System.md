@@ -58,8 +58,8 @@ Jtac | B_recon_JTAC_F | Aufklärungs-JTAC
 
 ### Loadouts / Fraktionen
 
-Loadouts | Vanilla Nato| US OCP | US UCP | BW Fleck | BW Tropen | Marine WD
------------- | ------------- | -------------| -------------| -------------| ------------- | -------------
+Loadouts | Vanilla Nato| US OCP | US UCP | BW Fleck | BW Tropen | Marine WD | '68 Vietnam
+------------ | ------------- | -------------| -------------| -------------| ------------- | ------------- | -------------
 Schütze |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: 
 Grenadier |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: |  
 Schütze Anti Tank |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark:
