@@ -6,15 +6,15 @@ Auch kommen regelmassig neue hinzu oder werdern verbessert.
 
 # Inhalt
 
--[TFW_fnc_groupattack]()
--[TFW_fnc_groupdefens]()
--[TFW_fnc_grouppatrol]()
--[TFW_fnc_hunting]()
--[TFW_fnc_spawnjet]()
--[TFW_fnc_disco]()
--[TFW_fnc_aircommander]()
--[TFW_fnc_drohnspawn]()
--[TFW_fnc_clearcargo]()
+- [TFW_fnc_groupattack](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_groupattack)
+- [TFW_fnc_groupdefens](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_groupdefens)
+- [TFW_fnc_grouppatrol](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_grouppatrol)
+- [TFW_fnc_hunting](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_hunting)
+- [TFW_fnc_spawnjet](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_spawnjet)
+- [TFW_fnc_disco](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_disco)
+- [TFW_fnc_aircommander](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_aircommander)
+- [TFW_fnc_drohnspawn](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_drohnspawn)
+- [TFW_fnc_clearcargo](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_clearcargo)
 
 
 
