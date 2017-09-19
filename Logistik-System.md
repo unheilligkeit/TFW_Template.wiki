@@ -354,6 +354,203 @@ Verfügt über Treibstoff.
 Verfügt über Fahrzeugmunition.
 
 
+## Stomper Logistik
+
+Stomperlogistik ist in Arma die eine neue Logistik Art.
+ 
+Um das Stomperlogistik Module zu einzurichten braucht es diese Dinge.
+
+1. Helipad mit denn Namen stomper_spawn
+
+2. Dann muss die Stomperlogistik in der init.sqf aktiviert werden und zwar. 
+mit der Funktion. [objekt] call TFW_fnc_sto_init;
+Der Parameter objekt muss mit dem Namen des Objekts der als Controller verwendet wird, Das können Objekte wie Laptop sein oder auch Spieler oder Fahrzeuge.
+Die funktion erkennt automatisch das Objekt und passt das ACE 3 Menü dementsprechend darauf an.
+
+Beispiel: [drohnenterminal2] call TFW_fnc_sto_init;
+
+### Stomper Inhalt
+
+Der Inhalt kann für bestimmte Fraktionen anderst sein.
+Die Stomper sind gedacht um ein Squad zu Versorgen.
+
+#### Muntion Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Sturmgewehr Mag. | 40
+Marksman Mag. | 10
+LMG Mag. | 10
+MMG Mag. | 10
+
+#### AT Muntion Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Einweg Launcher | 4
+Mehrweg Launcher AT | 2
+Mehrweg Launcher AA | 2
+AT Muntion | 6
+AA Muntion | 6
+
+#### Granaten Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Rauchgrante Weiss | 10
+Handgranate | 10
+Unterlauf Granten | 20
+IR Granate | 5
+Knicklicht Rot | 5
+Knicklicht Weiss | 5
+Knicklicht IR | 5
+Rauchgrante Violett | 5
+Rauchgrante Rot | 5
+Rauchgrante Grün | 5
+UGL Rauchgrante Weiss | 5
+UGL Rauchgrante Grün | 5
+UGL Rauchgrante Rot | 5
+UGL Flar Weiss | 5
+
+#### Sprengstoff Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Zünder | 2
+Zünder Gross | 2
+Entschärfer Kit | 2
+Minendetektor | 1
+SLAM Mine | 10
+Sprengladung | 10
+Ruchsackladung | 5
+AT Mine | 10
+Claymore | 10
+APSR Mine | 10
+Stolperdraht Mine | 10
+Spring Mine | 10
+
+#### Medizin Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Kochsalzlösung 1L | 20
+Kochsalzlösung 0.5L | 30
+Elastische Bandage | 80
+Mullbinde | 40
+Tourniquet | 10
+Epinephrine | 40
+Morphine | 40
+Operationsset | 2
+Erste Hilfe Kit | 2
+Leichensäcke | 10
+
+#### Support Stomper
+
+Inhalt | Anzahl
+------------ | -------------
+Funk klein | 2
+Funk gross | 2
+Vector | 2
+Laserdesignator | 2
+Laser Batterie | 2
+Spraydose Grün | 2
+Spraydose Rot | 2
+Kabelbinder | 10
+IR Strobe | 10
+Spaten | 4
+Kartenwerkzeug | 2
+Taschenlampe | 10
+Android | 5
+Ctab Tablet | 2
+DAGR | 2
+Bolzenschneider | 2
+Range Card | 2
+Helmkamera | 2
+Kestrel | 2
+Werkzeugkasten | 2
+UAV Batterie | 2
+Rucksack | 4
+
+
+## Luftdrohne Logistik
+
+Die AL 6 Drohen ist in Arma neu und kamm mit dem Orange DLC raus.
+ 
+Um das Luftdrohne Logistik Module zu einzurichten braucht es diese Dinge.
+
+1. Helipad mit denn Namen al6_spawn
+
+2. Dann muss die Luftdrohne Logistik in der init.sqf aktiviert werden und zwar. 
+mit der Funktion. [objekt] call call TFW_fnc_al6_init;
+Der Parameter objekt muss mit dem Namen des Objekts der als Controller verwendet wird, Das können Objekte wie Laptop sein oder auch Spieler oder Fahrzeuge.
+Die funktion erkennt automatisch das Objekt und passt das ACE 3 Menü dementsprechend darauf an.
+
+Beispiel: [drohnenterminal1] call TFW_fnc_al6_init;
+
+### AL 6 Inhalt
+
+Der Inhalt kann für bestimmte Fraktionen anderst sein.
+Die AL 6 sind gedacht um ein Fireteam zu Versorgen.
+
+#### Muntion AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+Sturmgewehr Mag. | 12
+
+#### MG Muntion AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+LMG Mag. | 2
+
+#### Granaten AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+Rauchgrante Weiss | 5
+Handgranate | 5
+Unterlauf Granten | 10
+
+#### Sprengstoff AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+Zünder | 2
+Entschärfer Kit | 2
+SLAM Mine | 1
+Sprengladung | 4
+
+#### Medizin AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+Kochsalzlösung 1L | 2
+Kochsalzlösung 0.5L | 8
+Elastische Bandage | 35
+Tourniquet | 2
+Epinephrine | 10
+Morphine | 10
+
+
+#### Support AL 6
+
+Inhalt | Anzahl
+------------ | -------------
+Funk klein | 2
+Vector | 2
+Spraydose Grün | 2
+Spraydose Rot | 2
+Kabelbinder | 5
+IR Strobe | 5
+Spaten | 2
+Taschenlampe | 2
+Android | 2
+Kartenwerkzeug | 2
+
+
+
+
 
 
 
