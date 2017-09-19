@@ -1,4 +1,4 @@
-# Logsitik System
+
 
 In Arma 3 ist Logistik vielseitig und bereichert jede Mission.
 Genauso vielseitig ist das Logistik System in disem Template.
