@@ -34,18 +34,21 @@ Der Inhalt kann für bestimmte Fraktionen anderst sein.
 Die Kisten sind gedacht um ein Fireteam zu Versorgen.
 
 Muntion Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Sturmgewehr Mag. | 20
 Marksman Mag. | 10
 
 MG Muntion Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 LMG Mag. | 5
 MMG Mag. | 5
 
 AT Muntion Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Einweg Launcher | 2
@@ -55,6 +58,7 @@ AT Muntion | 3
 AA Muntion | 3
 
 Granten Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Rauchgrante Weiss | 8
@@ -65,6 +69,7 @@ Rauchgrante Rot | 4
 Rauchgrante Grün | 4
 
 Sprengstoff Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Zünder | 2
@@ -74,6 +79,7 @@ Sprengladung | 6
 Ruchsackladung | 1
 
 Medizin Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Kochsalzlösung 1L | 4
@@ -86,6 +92,7 @@ Morphine | 10
 Operationsset | 1
 
 Muntion Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Funk klein | 2
@@ -107,6 +114,7 @@ Werkzeugkasten | 1
 Rucksack | 1
 
 Zigaretten Kiste
+
 Inhalt | Anzahl
 ------------ | -------------
 Zigaretten  | 20
