@@ -2,5 +2,8 @@
 
 # Willkommen im Missionstemplate Wiki 
 
-Das Wiki befindet sich im Aufbau und wird noch ergänzt.
-Absicht wird es sein alle funktionen des Template zu dokumentieren so das es einfach zu benutzen ist.
+Hier findest du zu unserem Template die Dokumentation. Bisher haben wir folgende Punkte:
+* [Funktionen](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen)
+* [Loadout System](https://github.com/unheilligkeit/TFW_Template/wiki/Loadout-System)
+* [Logistik System](https://github.com/unheilligkeit/TFW_Template/wiki/Logistik-System)
+* [Techcheck System](https://github.com/unheilligkeit/TFW_Template/wiki/Techcheck-System)
