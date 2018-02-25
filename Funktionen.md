@@ -289,6 +289,33 @@ Examples:
 Author:
     Florian
 	
+## TFW_fnc_farming
+
+Name: TFW_fnc_farming
+
+Description:
+    
+	Erstellt Zivilisten die der Feldarbeit nachgehen.
+	[_spawn,_anzahl] spawn TFW_fnc_farming;
+	
+Parameters:
+
+-	_spawn = Spawnpunkt auf Karte (Objekt)	
+-	_anzahl = Anzahl der Arbeiter (Intiger)
+	
+Returns:
+    
+	Nothing
+
+Examples:
+   
+   ````
+   [farm6,1] spawn TFW_fnc_farming ;
+   
+   ````		
+Author:
+    Florian
+	
 	
 
 
