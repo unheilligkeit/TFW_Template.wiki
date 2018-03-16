@@ -23,7 +23,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 - Bundeswehr Flecktarn
 - Bundeswehr Tropentarn
 - US Marine Woodland
-- CSAT Viper Sechseck _(benötigt Apex)_
+- CSAT Viper Hex _(benötigt Apex)_
+- CSAT Viper Grün Hex _(benötigt Apex)_
 
  
 ### Loadouts / Classnames
@@ -89,30 +90,30 @@ Jtac  |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heav
 Breacher  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x:
 Paramedic  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x:
 
-### Loadouts / Fraktionen (CSAT)
+### Loadouts / Fraktionen (Opfor)
 
-Loadouts | CSAT Viper Sechseck
------------- | ------------- 
-Schütze |  :heavy_check_mark:
+Loadouts | CSAT Viper Hex | CSAT Viper GHex
+------------ | ------------- | -------------
+Schütze | :heavy_check_mark: | :heavy_check_mark:
 Grenadier 
-Schütze Anti-Tank |  :heavy_check_mark:
+Schütze Anti-Tank | :heavy_check_mark: | :heavy_check_mark:
 LMG Schütze
-Teamleader |  :heavy_check_mark:
+Teamleader | :heavy_check_mark: | :heavy_check_mark:
 Squadleader
-Medic |  :heavy_check_mark:
+Medic | :heavy_check_mark: | :heavy_check_mark:
 Offizier
 Marksman
-Besatzung | :heavy_multiplication_x:
-Helipilot | :heavy_multiplication_x:
-Helicrew | :heavy_multiplication_x:
-Logistiker | :heavy_multiplication_x:
-MMG | :heavy_multiplication_x:
-MMG Assist | :heavy_multiplication_x:
-AT Spezialist | :heavy_multiplication_x:
-AT Assist | :heavy_multiplication_x:
-AA Spezialist | :heavy_multiplication_x:
-AA Assist | :heavy_multiplication_x:
-UAV Operator | :heavy_multiplication_x:
+Besatzung | :heavy_multiplication_x: | :heavy_multiplication_x:
+Helipilot | :heavy_multiplication_x: | :heavy_multiplication_x:
+Helicrew | :heavy_multiplication_x: | :heavy_multiplication_x:
+Logistiker | :heavy_multiplication_x: | :heavy_multiplication_x:
+MMG | :heavy_multiplication_x: | :heavy_multiplication_x:
+MMG Assist | :heavy_multiplication_x: | :heavy_multiplication_x:
+AT Spezialist | :heavy_multiplication_x: | :heavy_multiplication_x:
+AT Assist | :heavy_multiplication_x: | :heavy_multiplication_x:
+AA Spezialist | :heavy_multiplication_x: | :heavy_multiplication_x:
+AA Assist | :heavy_multiplication_x: | :heavy_multiplication_x:
+UAV Operator
 Eod
 Jet Pilot
 Sniper
