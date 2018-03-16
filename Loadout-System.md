@@ -57,17 +57,17 @@ Spotter | B_spotter_F | O_spotter_F | Spotter
 Jtac | B_recon_JTAC_F | O_recon_JTAC_F | Aufklärungs-JTAC
 
 
-### Loadouts / Fraktionen
+### Loadouts / Fraktionen (Blufor)
 
-Loadouts | Vanilla Nato| US OCP | US UCP | BW Fleck | BW Tropen | Marine WD | '68 Vietnam | Schweizer Armee | CSAT Viper
------------- | ------------- | -------------| -------------| -------------| ------------- | ------------- | ------------- | ------------- | -------------
-Schütze |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+Loadouts | Vanilla Nato | US OCP | US UCP | BW Fleck | BW Tropen | Marine WD | '68 Vietnam | Schweizer Armee
+------------ | ------------- | -------------| -------------| -------------| ------------- | ------------- | ------------- | -------------
+Schütze |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Grenadier |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
-Schütze Anti Tank |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+Schütze Anti Tank |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 LMG Schütze |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark:| :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:
-Teamleader |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+Teamleader |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Squadleader |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-Medic |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+Medic |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Offizier |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Marksman |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Besatzung |  :heavy_check_mark: |  :heavy_check_mark:  |   :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
@@ -89,3 +89,34 @@ Jtac  |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heav
 Breacher  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x:
 Paramedic  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x:
 
+### Loadouts / Fraktionen (CSAT)
+
+Loadouts | CSAT Viper
+------------ | ------------- 
+Schütze |  :heavy_check_mark:
+Grenadier
+Schütze Anti-Tank |  :heavy_check_mark:
+LMG Schütze
+Teamleader |  :heavy_check_mark:
+Squadleader
+Medic |  :heavy_check_mark:
+Offizier
+Marksman
+Besatzung
+Helipilot
+Helicrew
+Logistiker
+MMG
+MMG Assist
+AT Spezialist
+AT Assist
+AA Spezialist
+AA Assist
+UAV Operator
+Eod
+Jet Pilot
+Sniper
+Spotter
+JTAC
+Breacher
+Paramedic
