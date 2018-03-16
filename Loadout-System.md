@@ -23,7 +23,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 - Bundeswehr Flecktarn
 - Bundeswehr Tropentarn
 - US Marine Woodland
-- CSAT Viper _(benötigt Apex)_
+- CSAT Viper Sechseck _(benötigt Apex)_
 
  
 ### Loadouts / Classnames
@@ -91,7 +91,7 @@ Paramedic  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multip
 
 ### Loadouts / Fraktionen (CSAT)
 
-Loadouts | CSAT Viper
+Loadouts | CSAT Viper Sechseck
 ------------ | ------------- 
 Schütze |  :heavy_check_mark:
 Grenadier
