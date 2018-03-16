@@ -23,37 +23,38 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 - Bundeswehr Flecktarn
 - Bundeswehr Tropentarn
 - US Marine Woodland
+- CSAT Viper
 
  
 ### Loadouts / Classnames
 
-Loadout | Classname | Editor Name
+Loadout | Classname (Blufor) | Classname (Opfor) | Editor Name
 ------------ | ------------- | -------------
-Schütze | B_Soldier_F | Schütze
-Grenadier | B_Soldier_GL_F | Grenadier
-Schütze Anti Tank | B_soldier_LAT_F | Schütze (Panzerabwehr)
-LMG Schütze | B_soldier_AR_F | Automatik-Schütze 
-Teamleader | B_Soldier_TL_F | Teamleader
-Squadleader | B_Soldier_SL_F | Truppführer
-Medic | B_medic_F | Sanitäter
-Offizier | B_officer_F | Offizier
-Marksman | B_soldier_M_F | Scharfschütze
-Besatzung | B_crew_F | Besatzungsmitglied
-Helipilot | B_Helipilot_F | Helikopterpilot
-Helicrew | B_Helicrew_F | Helikopterbesatzung
-Logistiker | B_soldier_repair_F | Reperaturspezialist
-MMG | B_HeavyGunner_F | Schwerer Schütze
-MMG Assist | B_soldier_AAR_F | Zweiter Automatik-Schütze
-AT Spezialist | B_soldier_AT_F | Raketenspezialist (Panzerabwehr)
-AT Assist | B_soldier_AAT_F | Zweiter Raketenspezialist (Panzerabwehr)
-AA Spezialist | B_soldier_AA_F | Raketenspezialist (Flugabwehr)
-AA Assist | B_soldier_AAA_F | Zweiter Raketenspezialist (Flugabwehr)
-UAV Operator | B_soldier_UAV_F | UAV Operator
-Eod | B_soldier_exp_F | Sprengmeister
-Jet Pilot | B_Fighter_Pilot_F | Kampfpilot
-Sniper | B_sniper_F | Sniper
-Spotter | B_spotter_F | Spotter
-Jtac | B_recon_JTAC_F | Aufklärungs-JTAC
+Schütze | B_Soldier_F | O_Soldier_F | Schütze
+Grenadier | B_Soldier_GL_F | O_Soldier_GL_F | Grenadier
+Schütze Anti Tank | B_soldier_LAT_F | O_soldier_LAT_F | Schütze (Panzerabwehr)
+LMG Schütze | B_soldier_AR_F | O_soldier_AR_F | Automatik-Schütze 
+Teamleader | B_Soldier_TL_F | O_Soldier_TL_F | Teamleader
+Squadleader | B_Soldier_SL_F | O_Soldier_SL_F | Truppführer
+Medic | B_medic_F | O_medic_F | Sanitäter
+Offizier | B_officer_F | O_officer_F | Offizier
+Marksman | B_soldier_M_F | O_soldier_M_F | Scharfschütze
+Besatzung | B_crew_F | O_crew_F | Besatzungsmitglied
+Helipilot | B_Helipilot_F | O_Helipilot_F | Helikopterpilot
+Helicrew | B_Helicrew_F | O_Helicrew_F | Helikopterbesatzung
+Logistiker | B_soldier_repair_F | O_soldier_repair_F | Reperaturspezialist
+MMG | B_HeavyGunner_F | O_HeavyGunner_F | Schwerer Schütze
+MMG Assist | B_soldier_AAR_F | O_soldier_AAR_F | Zweiter Automatik-Schütze
+AT Spezialist | B_soldier_AT_F | O_soldier_AT_F | Raketenspezialist (Panzerabwehr)
+AT Assist | B_soldier_AAT_F | O_soldier_AAT_F | Zweiter Raketenspezialist (Panzerabwehr)
+AA Spezialist | B_soldier_AA_F | O_soldier_AA_F | Raketenspezialist (Flugabwehr)
+AA Assist | B_soldier_AAA_F | O_soldier_AAA_F | Zweiter Raketenspezialist (Flugabwehr)
+UAV Operator | B_soldier_UAV_F | O_soldier_UAV_F | UAV Operator
+Eod | B_soldier_exp_F | O_soldier_exp_F | Sprengmeister
+Jet Pilot | B_Fighter_Pilot_F | O_Fighter_Pilot_F | Kampfpilot
+Sniper | B_sniper_F | O_sniper_F | Sniper
+Spotter | B_spotter_F | O_spotter_F | Spotter
+Jtac | B_recon_JTAC_F | O_recon_JTAC_F | Aufklärungs-JTAC
 
 
 ### Loadouts / Fraktionen
