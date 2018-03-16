@@ -29,7 +29,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ### Loadouts / Classnames
 
 Loadout | Classname (Blufor) | Classname (Opfor) | Editor Name
------------- | ------------- | -------------
+------------ | ------------- |  ------------- | ------------- 
 Schütze | B_Soldier_F | O_Soldier_F | Schütze
 Grenadier | B_Soldier_GL_F | O_Soldier_GL_F | Grenadier
 Schütze Anti Tank | B_soldier_LAT_F | O_soldier_LAT_F | Schütze (Panzerabwehr)
