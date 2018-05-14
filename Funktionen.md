@@ -356,7 +356,8 @@ Description:
 Parameters:
 	
 -	_object =  Objekt dem das Loadout dialog hinzugefügt wird. (Objekt)
--   _Boolean = True alle Loadouts werden angezeigt. / False nur die Loadouts der eingestelten Fraktion werden angezeigt. (Boolean)	
+-   _Boolean = True alle Loadouts werden angezeigt. / False nur die Loadouts der eingestelten Fraktion werden angezeigt. (Boolean)
+
 Returns:
     
 	Nothing
