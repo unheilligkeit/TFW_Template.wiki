@@ -316,7 +316,7 @@ Examples:
 Author:
     Florian
 	
-## TFW_fnc_clearcargo
+## TFW_fnc_ambient_sounds
 
 Name: TFW_fnc_ambient_sounds
 
