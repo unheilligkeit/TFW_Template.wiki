@@ -343,5 +343,32 @@ Author:
     Florian
 	
 	
+## TFW_fnc_loadoutchest
+
+Name: TFW_fnc_loadoutchest
+
+Description:
+    
+	Erstellt eine Loadout auswahl mit Ace Interaktion.
+	[_object,_Boolean] call TFW_fnc_loadoutchest;
+	
+Parameters:
+	
+-	_object =  Objekt dem das Loadout dialog hinzugefügt wird. (Objekt)
+-   _Boolean = True alle Loadouts werden angezeigt. / False nur die Loadouts der eingestelten Fraktion werden angezeigt. (Boolean)	
+Returns:
+    
+	Nothing
+
+Examples:
+   
+   ````
+   [kiste,false] call TFW_fnc_loadoutchest;
+   
+   ````		
+Author:
+    Florian
+	
+	
 
 
