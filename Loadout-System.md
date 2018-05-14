@@ -95,14 +95,14 @@ Paramedic  | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multip
 Loadouts | CSAT Viper Hex | CSAT Viper GHex
 ------------ | ------------- | -------------
 Schütze | :heavy_check_mark: | :heavy_check_mark:
-Grenadier 
+Grenadier | :heavy_multiplication_x: | :heavy_multiplication_x:
 Schütze Anti-Tank | :heavy_check_mark: | :heavy_check_mark:
-LMG Schütze
+LMG Schütze | :heavy_multiplication_x: | :heavy_multiplication_x:
 Teamleader | :heavy_check_mark: | :heavy_check_mark:
-Squadleader
+Squadleader | :heavy_multiplication_x: | :heavy_multiplication_x:
 Medic | :heavy_check_mark: | :heavy_check_mark:
-Offizier
-Marksman
+Offizier | :heavy_multiplication_x: | :heavy_multiplication_x:
+Marksman | :heavy_multiplication_x: | :heavy_multiplication_x:
 Besatzung | :heavy_multiplication_x: | :heavy_multiplication_x:
 Helipilot | :heavy_multiplication_x: | :heavy_multiplication_x:
 Helicrew | :heavy_multiplication_x: | :heavy_multiplication_x:
@@ -113,11 +113,11 @@ AT Spezialist | :heavy_multiplication_x: | :heavy_multiplication_x:
 AT Assist | :heavy_multiplication_x: | :heavy_multiplication_x:
 AA Spezialist | :heavy_multiplication_x: | :heavy_multiplication_x:
 AA Assist | :heavy_multiplication_x: | :heavy_multiplication_x:
-UAV Operator
-Eod
-Jet Pilot
-Sniper
-Spotter
-JTAC
-Breacher
-Paramedic
+UAV Operator | :heavy_multiplication_x: | :heavy_multiplication_x:
+Eod | :heavy_multiplication_x: | :heavy_multiplication_x:
+Jet Pilot | :heavy_multiplication_x: | :heavy_multiplication_x:
+Sniper | :heavy_multiplication_x: | :heavy_multiplication_x:
+Spotter | :heavy_multiplication_x: | :heavy_multiplication_x:
+JTAC | :heavy_multiplication_x: | :heavy_multiplication_x:
+Breacher | :heavy_multiplication_x: | :heavy_multiplication_x:
+Paramedic | :heavy_multiplication_x: | :heavy_multiplication_x:
