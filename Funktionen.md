@@ -17,6 +17,7 @@ Auch kommen regelmassig neue hinzu oder werdern verbessert.
 - [TFW_fnc_clearcargo](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_clearcargo)
 - [TFW_fnc_farming](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_farming)
 - [TFW_fnc_ambient_sounds](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_ambient_sounds)
+- [TFW_fnc_loadoutchest](https://github.com/unheilligkeit/TFW_Template/wiki/Funktionen#tfw_fnc_loadoutchest)
 
 
 ## TFW_fnc_groupattack
