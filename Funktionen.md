@@ -320,6 +320,7 @@ Author:
 ## TFW_fnc_ambient_sounds
 
 Name: TFW_fnc_ambient_sounds
+Config: Will man weitere Sounds hinzufügen, so muss die genaue Länge des Sounds ergänzt werden. Um den die Länge herauszufinden, benutzt man von Arma 3 Tools, das AudioTool -> WSSDecoder. Die Sounds findet man im Arma Hauptverzeichnis -> Addons -> sounds_f.pbo
 
 Description:
     
